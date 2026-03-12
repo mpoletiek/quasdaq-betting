@@ -1,0 +1,12 @@
+# Wallet and sensitive data
+wallet.json
+*.env
+
+# Node modules (can be reinstalled)
+node_modules/
+
+# Generated files
+bets.json
+auto-state.json
+results.json
+*.log

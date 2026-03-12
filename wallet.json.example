@@ -1,0 +1,6 @@
+{
+  "address": "0xYOUR_WALLET_ADDRESS_HERE",
+  "privateKey": "0xYOUR_PRIVATE_KEY_HERE",
+  "rpcUrl": "https://rpc.quai.network",
+  "chainId": 9
+}
